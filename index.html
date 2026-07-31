@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BITOBE · HR-решения для эффективности цифровой экосистемы</title>
+<meta name="description" content="19 HR-решений для цифровых экосистем и e-commerce: юнит-экономика, масштабируемость, устойчивость, связность и клиентский опыт. BITOBE — HR- и организационный консалтинг.">
+<meta property="og:title" content="BITOBE · HR-решения для эффективности цифровой экосистемы">
+<meta property="og:description" content="19 решений по пяти операционным приоритетам. Каждое реализуемо как отдельный проект: диагностика, компактный пилот, измеримый результат.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&family=PT+Serif:ital,wght@1,400;1,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy-deep:#19194c;
+  --navy:#182d8d;
+  --copper:#be9176;
+  --steel:#7a899a;
+  --white:#ffffff;
+  --paper:#f3f4f7;
+  --paper-alt:#e9ebf1;
+  --ink:#19194c;
+  --r:100px;
+  --r-md:56px;
+  --r-sm:32px;
+  --max:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  font-family:'Onest',system-ui,-apple-system,'Segoe UI',sans-serif;
+  background:var(--paper);color:var(--ink);
+  font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+section{padding:104px 0}
+.sec-dark{background:var(--navy-deep);color:var(--white)}
+.sec-blue{background:var(--navy);color:var(--white)}
+.sec-alt{background:var(--paper-alt)}
+
+/* ---------- типографика ---------- */
+h1,h2,h3,h4{font-weight:700;letter-spacing:-0.015em;line-height:1.05}
+h1{font-size:clamp(38px,5.4vw,68px);line-height:1.02;letter-spacing:-0.03em}
+h2{font-size:clamp(28px,3.4vw,44px);line-height:1.06;letter-spacing:-0.022em}
+h3{font-size:clamp(21px,2vw,27px);line-height:1.12;letter-spacing:-0.018em}
+h4{font-size:19px;line-height:1.2;letter-spacing:-0.015em}
+.serif{font-family:'PT Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-0.01em}
+p{font-size:17px;line-height:1.6}
+.lead{font-size:clamp(17px,1.5vw,20px);line-height:1.6;max-width:64ch}
+.muted{color:var(--steel)}
+.sec-dark .muted,.sec-blue .muted{color:#aab6c6}
+
+/* ---------- служебные ---------- */
+.eyebrow{display:flex;align-items:baseline;gap:14px;margin-bottom:26px;
+  font-size:12px;text-transform:uppercase;letter-spacing:0.16em;font-weight:600}
+.eyebrow .num{font-family:'PT Serif',serif;font-style:italic;font-size:26px;
+  color:var(--copper);letter-spacing:0;line-height:1}
+.rule{height:1px;background:var(--copper);border:0;width:100%;opacity:.85}
+.rule-thin{height:1px;background:rgba(25,25,76,.14);border:0;width:100%}
+.sec-dark .rule-thin,.sec-blue .rule-thin{background:rgba(255,255,255,.16)}
+.head-block{max-width:900px;margin-bottom:56px}
+.head-block .rule{margin:26px 0 24px;max-width:180px}
+
+/* ---------- шапка ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(25,25,76,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid rgba(190,145,118,.35)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-weight:700;font-size:20px;letter-spacing:.14em;color:#fff;text-decoration:none}
+.nav ul{display:flex;gap:30px;list-style:none}
+.nav a.link{color:#c9d2de;text-decoration:none;font-size:14px;font-weight:500}
+.nav a.link:hover{color:var(--copper)}
+
+/* ---------- герой ---------- */
+.hero{background:var(--navy);color:#fff;padding:0;overflow:hidden}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.88fr);gap:64px;align-items:center;
+  padding:112px 0 96px}
+.hero h1 em{font-family:'PT Serif',serif;font-style:italic;font-weight:400;color:var(--copper)}
+.hero .rule{max-width:220px;margin:34px 0 28px}
+.hero p{font-size:19px;max-width:52ch;color:#dfe4ee}
+.btn{display:inline-block;margin-top:38px;padding:16px 34px;background:var(--copper);
+  color:var(--navy-deep);text-decoration:none;font-weight:600;font-size:16px;
+  border-radius:0 var(--r-sm) 0 0;transition:transform .18s ease,background .18s ease}
+.btn:hover{background:#cfa287;transform:translateY(-2px)}
+.hero-figure{background:var(--navy-deep);border-radius:0 var(--r) 0 0;padding:38px 32px}
+.fig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);align-items:center}
+.fig-lever{position:relative;padding-right:30px}
+.fig-lever::after{content:"";position:absolute;right:0;top:50%;width:30px;height:1px;
+  background:var(--copper)}
+.fig-frame{border:1px solid var(--copper);border-radius:0 var(--r-sm) 0 0;padding:22px 20px 20px}
+.fig-t{font-family:'Onest',sans-serif;font-weight:700;font-size:20px;letter-spacing:-.02em;
+  color:#fff;margin-bottom:10px}
+.fig-s{font-family:'Onest',sans-serif;font-size:13.5px;line-height:1.45;color:#8fa0b8}
+.fig-list{list-style:none;margin:0;padding:0 0 0 26px;border-left:1px solid var(--copper);
+  display:flex;flex-direction:column;gap:9px}
+.fig-item{position:relative;background:var(--navy);color:#fff;font-family:'Onest',sans-serif;
+  font-size:15px;font-weight:500;letter-spacing:-.01em;padding:11px 16px}
+.fig-item::before{content:"";position:absolute;left:-26px;top:50%;width:26px;height:1px;
+  background:var(--copper);opacity:.85}
+.fig-item.is-on{background:var(--copper);color:var(--navy-deep);font-weight:600}
+
+/* ---------- карточки приоритетов ---------- */
+.grid-5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;align-items:stretch}
+.pcard{background:var(--white);border-radius:0 var(--r-md) 0 0;padding:30px 26px 26px;
+  border-top:2px solid var(--copper);display:flex;flex-direction:column;
+  text-decoration:none;color:var(--ink);transition:transform .2s ease,box-shadow .2s ease}
+.pcard:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(25,25,76,.45)}
+.pcard .mark{font-family:'PT Serif',serif;font-style:italic;font-size:34px;color:var(--copper);
+  line-height:1;margin-bottom:16px}
+.pcard h3{margin-bottom:14px;overflow-wrap:break-word;hyphens:auto}
+.pcard p{overflow-wrap:break-word}
+@supports (grid-template-rows:subgrid){
+  .grid-5{grid-template-rows:auto auto auto auto auto}
+  .pcard{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0}
+  .pcard .go{margin-top:0;align-self:end}
+}
+.pcard p{font-size:14.5px;line-height:1.55;color:#41496b}
+.pcard .lever{margin-top:16px;padding-top:16px;border-top:1px solid rgba(25,25,76,.12);
+  font-size:13.5px;line-height:1.5;color:#4c5570}
+.pcard .lever b{color:var(--navy);font-weight:600}
+.pcard .go{margin-top:auto;padding-top:20px;font-size:13px;font-weight:600;color:var(--navy);
+  letter-spacing:.02em}
+.pcard:hover .go{color:var(--copper)}
+
+/* ---------- шаги подхода ---------- */
+.grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.step{padding-top:22px;border-top:1px solid rgba(255,255,255,.28)}
+.step .n{font-family:'PT Serif',serif;font-style:italic;font-size:30px;color:var(--copper);
+  line-height:1;margin-bottom:14px}
+.step h4{margin-bottom:12px;color:#fff}
+.step p{font-size:15px;color:#c8d1e0;line-height:1.55}
+
+/* ---------- точки входа ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.entry{background:var(--navy-deep);color:#fff;border-radius:0 0 var(--r-md) 0;
+  padding:30px 28px;text-decoration:none;display:flex;flex-direction:column;
+  transition:background .2s ease}
+.entry:hover{background:var(--navy)}
+.entry .q{font-family:'PT Serif',serif;font-style:italic;font-size:20px;line-height:1.35;
+  color:#fff;margin-bottom:18px}
+.entry .a{font-size:14.5px;color:#c2ccdb;line-height:1.55;margin-bottom:22px}
+.entry .go{margin-top:auto;font-size:13px;font-weight:600;color:var(--copper);letter-spacing:.02em}
+
+/* ---------- блоки решений ---------- */
+.deck{padding-top:64px;margin-top:64px;border-top:1px solid rgba(25,25,76,.16)}
+.deck:first-of-type{border-top:0;margin-top:0}
+.deck-tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--copper);margin-bottom:18px}
+.deck > h3{max-width:24ch;margin-bottom:18px;font-size:clamp(23px,2.4vw,32px)}
+.deck > p.deck-intro{max-width:70ch;color:#4c5570;margin-bottom:34px}
+details.sol{background:var(--white);border-radius:0 var(--r-sm) 0 0;margin-bottom:12px;
+  border-left:2px solid var(--copper);overflow:hidden}
+details.sol[open]{box-shadow:0 20px 44px -28px rgba(25,25,76,.5)}
+details.sol > summary{list-style:none;cursor:pointer;padding:22px 28px;
+  display:flex;align-items:baseline;gap:18px}
+details.sol > summary::-webkit-details-marker{display:none}
+summary .idx{font-family:'PT Serif',serif;font-style:italic;font-size:20px;color:var(--copper);
+  min-width:26px;line-height:1}
+summary .ttl{font-weight:600;font-size:18.5px;letter-spacing:-.015em;flex:1;line-height:1.25}
+summary .plus{color:var(--steel);font-size:22px;line-height:1;font-weight:400}
+details.sol[open] summary .plus{color:var(--copper)}
+.sol-body{padding:4px 28px 30px 72px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:26px 36px}
+.sol-body .full{grid-column:1/-1}
+.sol-body h5{font-size:11.5px;text-transform:uppercase;letter-spacing:.14em;font-weight:600;
+  color:var(--steel);margin-bottom:10px}
+.sol-body p{font-size:15.5px;line-height:1.58;color:#3d4463}
+.sol-body ul{margin:0;padding-left:18px}
+.sol-body li{font-size:15.5px;line-height:1.5;color:#3d4463;margin-bottom:7px}
+.sol-body li::marker{color:var(--copper)}
+.effect{background:var(--paper-alt);border-radius:0 var(--r-sm) 0 0;padding:20px 24px}
+.effect p{color:var(--navy-deep)}
+
+/* ---------- внедрение ---------- */
+.phase{background:var(--white);border-radius:0 var(--r-sm) 0 0;padding:26px 24px;
+  border-top:2px solid var(--navy)}
+.phase h4{margin-bottom:10px}
+.phase p{font-size:15px;color:#4c5570;line-height:1.55}
+.phase .term{margin-top:14px;font-family:'PT Serif',serif;font-style:italic;
+  font-size:17px;color:var(--copper)}
+.two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:34px}
+.note{background:var(--navy-deep);color:#fff;border-radius:0 var(--r-md) 0 0;padding:32px 30px}
+.note h4{color:var(--copper);margin-bottom:14px}
+.note p{font-size:15.5px;color:#ccd5e2;line-height:1.6}
+
+/* ---------- результат ---------- */
+.res-row{display:grid;grid-template-columns:260px 1fr;gap:32px;padding:26px 0;
+  border-bottom:1px solid rgba(25,25,76,.14);align-items:start}
+.res-row:first-of-type{border-top:1px solid rgba(25,25,76,.14)}
+.res-row .cat{font-weight:600;font-size:19px;color:var(--navy);letter-spacing:-.015em}
+.tags{display:flex;flex-wrap:wrap;gap:9px}
+.tag{background:var(--white);border-radius:0 18px 0 0;padding:9px 16px;font-size:14.5px;
+  color:#3d4463;border-left:2px solid var(--copper)}
+
+/* ---------- почему bitobe ---------- */
+.exp-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:36px}
+.exp{padding-top:16px;border-top:1px solid rgba(25,25,76,.2);font-size:14.5px;
+  line-height:1.4;color:#3d4463}
+.exp .n{display:block;font-family:'PT Serif',serif;font-style:italic;font-size:17px;
+  color:var(--copper);margin-bottom:8px}
+
+/* ---------- следующий шаг ---------- */
+.meet{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:44px}
+.meet-card{background:rgba(255,255,255,.06);border-radius:0 var(--r-md) 0 0;padding:34px 32px;
+  border-top:2px solid var(--copper)}
+.meet-card h4{color:#fff;margin-bottom:18px}
+.meet-card ul{list-style:none}
+.meet-card li{font-size:15.5px;line-height:1.5;color:#ccd5e2;padding-left:20px;position:relative;
+  margin-bottom:11px}
+.meet-card li::before{content:"";position:absolute;left:0;top:10px;width:8px;height:1px;
+  background:var(--copper)}
+.meet-card .fmt{margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16);
+  font-family:'PT Serif',serif;font-style:italic;font-size:16px;color:var(--copper)}
+
+/* ---------- футер ---------- */
+footer{background:var(--navy-deep);color:#c2ccdb;padding:64px 0 48px}
+footer .logo{display:inline-block;margin-bottom:20px}
+footer p{font-size:15px;line-height:1.6;max-width:60ch}
+footer a{color:var(--copper);text-decoration:none}
+footer a:hover{text-decoration:underline}
+.foot-line{margin:30px 0 26px}
+
+/* ---------- адаптив ---------- */
+@media (max-width:1080px){
+  .grid-5{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .exp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  section{padding:72px 0}
+  .wrap{padding:0 22px}
+  .hero-inner{grid-template-columns:minmax(0,1fr);gap:40px;padding:72px 0 64px}
+  .grid-4,.grid-3,.two-col,.meet{grid-template-columns:minmax(0,1fr)}
+  .sol-body{grid-template-columns:minmax(0,1fr);padding:4px 24px 26px 24px}
+  .res-row{grid-template-columns:minmax(0,1fr);gap:14px}
+  .nav ul{display:none}
+  :root{--r:64px;--r-md:40px}
+}
+@media (max-width:560px){
+  .fig{grid-template-columns:minmax(0,1fr);gap:22px}
+  .fig-lever{padding-right:0}
+  .fig-lever::after{display:none}
+  .grid-5{grid-template-columns:minmax(0,1fr)}
+  .exp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">BITOBE</a>
+    <ul>
+      <li><a class="link" href="#model">Модель</a></li>
+      <li><a class="link" href="#solutions">Решения</a></li>
+      <li><a class="link" href="#implementation">Внедрение</a></li>
+      <li><a class="link" href="#result">Результат</a></li>
+      <li><a class="link" href="#next">Следующий шаг</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ============ ГЕРОЙ ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <h1>HR-решения для эффективности <em>цифровой экосистемы</em></h1>
+      <hr class="rule">
+      <p>19 решений, сгруппированных по пяти операционным приоритетам компаний, которые растут быстрее рынка: юнит-экономика, масштабируемость, устойчивость, связность и клиентский опыт. Каждое реализуемо как отдельный проект.</p>
+      <a class="btn" href="#model">Смотреть решения</a>
+    </div>
+    <div class="hero-figure">
+      <div class="fig" role="img" aria-label="Схема: HR-рычаги влияют на пять операционных приоритетов">
+        <div class="fig-lever">
+          <div class="fig-frame">
+            <div class="fig-t">HR-рычаги</div>
+            <div class="fig-s">структура&nbsp;· навыки ·<br>руководители&nbsp;· культура</div>
+          </div>
+        </div>
+        <ul class="fig-list">
+          <li class="fig-item">Юнит-экономика</li>
+          <li class="fig-item">Масштабируемость</li>
+          <li class="fig-item is-on">Устойчивость</li>
+          <li class="fig-item">Связность</li>
+          <li class="fig-item">Клиентский опыт</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 01 МОДЕЛЬ ============ -->
+<section id="model">
+  <div class="wrap">
+    <div class="head-block">
+      <div class="eyebrow"><span class="num">01</span><span>Модель</span></div>
+      <h2>Пять операционных приоритетов, на которые влияют HR-решения</h2>
+      <hr class="rule">
+      <p class="lead">В основе предложения — единая модель эффективности цифровой экосистемы из пяти приоритетов. Компания может выбрать один или несколько фокусов с учётом задач конкретного бизнес-направления, региона или операционного контура. Каждая карточка ведёт к решениям соответствующего приоритета.</p>
+    </div>
+
+    <div class="grid-5">
+      <a class="pcard" href="#deck-unit">
+        <div class="mark">₽</div>
+        <h3>Юнит-экономика</h3>
+        <p>Минимальные затраты на персонал в расчёте на заказ, отправление или обслуженного клиента.</p>
+        <div class="lever"><b>HR влияет через:</b> численность, производительность руководителей, организационную структуру и распределение ответственности между направлениями.</div>
+        <div class="go">К решениям →</div>
+      </a>
+      <a class="pcard" href="#deck-scale">
+        <div class="mark">↗</div>
+        <h3>Масштабируемость</h3>
+        <p>Способность открывать новые площадки, регионы и сервисы без потери качества и без ручного управления.</p>
+        <div class="lever"><b>HR влияет через:</b> кадровую модель запуска, скорость ввода в строй, модульные роли, кросс-обучение и кадровые пулы.</div>
+        <div class="go">К решениям →</div>
+      </a>
+      <a class="pcard" href="#deck-stability">
+        <div class="mark">◇</div>
+        <h3>Устойчивость</h3>
+        <p>Стабильная работа без кадровых разрывов, провалов укомплектованности и потери ключевых людей.</p>
+        <div class="lever"><b>HR влияет через:</b> стандарты управления, раннюю текучесть, преемственность, оценку потенциала и ценностное предложение работодателя.</div>
+        <div class="go">К решениям →</div>
+      </a>
+      <a class="pcard" href="#deck-link">
+        <div class="mark">⇄</div>
+        <h3>Связность</h3>
+        <p>Скорость решений и согласованность направлений в распределённой и недавно объединённой структуре.</p>
+        <div class="lever"><b>HR влияет через:</b> полномочия руководителей, маршруты эскалации, межфункциональные правила и управленческую интеграцию бизнесов.</div>
+        <div class="go">К решениям →</div>
+      </a>
+      <a class="pcard" href="#deck-cx">
+        <div class="mark">◎</div>
+        <h3>Клиентский опыт</h3>
+        <p>Одинаково высокое качество исполнения в тысячах точек контакта с покупателем и партнёром.</p>
+        <div class="lever"><b>HR влияет через:</b> подготовку сотрудников, наставничество, стандарты фронт-линии и качество обучения.</div>
+        <div class="go">К решениям →</div>
+      </a>
+    </div>
+
+    <p class="lead" style="margin-top:40px;color:#4c5570">Далее представлены решения, каждое из которых можно реализовать как отдельный проект с понятным результатом для бизнеса.</p>
+  </div>
+</section>
+
+<!-- ============ 02 ПОДХОД ============ -->
+<section class="sec-blue" id="approach">
+  <div class="wrap">
+    <div class="head-block">
+      <div class="eyebrow"><span class="num">02</span><span>Подход</span></div>
+      <h2>От операционной задачи к HR-инструменту и его внедрению</h2>
+      <hr class="rule">
+      <p class="lead" style="color:#dfe4ee">Работа начинается с определения операционного приоритета и ограничений, которые мешают достигать нужного результата. Для каждого приоритета используется единая логика.</p>
+    </div>
+
+    <div class="grid-4">
+      <div class="step">
+        <div class="n">1</div>
+        <h4>Определяем операционную задачу</h4>
+        <p>Например: стоимость обработки заказа растёт быстрее объёма, новый объект долго выходит на норму, пик закрывается переработками или качество различается между точками.</p>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <h4>Выбираем HR-рычаг</h4>
+        <p>Определяем фактор, влияющий на проблему: численность, структура, качество управления, компетентность сотрудников, наставничество, преемственность или взаимодействие функций.</p>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <h4>Проектируем решение</h4>
+        <p>Разрабатываем модель, стандарт, систему оценки, дашборд, процесс, инструменты для руководителей или архитектуру обучения.</p>
+      </div>
+      <div class="step">
+        <div class="n">4</div>
+        <h4>Внедряем через обучение и сопровождение</h4>
+        <p>Обучаем руководителей и сотрудников новым практикам, готовим внутренних экспертов, сопровождаем пилот и корректируем решение по результатам.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 РЕШЕНИЯ ============ -->
+<section id="solutions">
+  <div class="wrap">
+    <div class="head-block">
+      <div class="eyebrow"><span class="num">03</span><span>Решения</span></div>
+      <h2>Какие проекты BITOBE предлагает рассмотреть</h2>
+      <hr class="rule">
+      <p class="lead">На основе опыта работы с крупными распределёнными компаниями мы выделили HR-инструменты, которые наиболее заметно влияют на операционную эффективность и скорость роста. Можно выбрать одно или несколько направлений, актуальных для конкретного бизнес-направления или контура.</p>
+    </div>
+
+    <div class="deck-tag" style="margin-bottom:20px">Типовые точки входа</div>
+    <div class="grid-3" style="margin-bottom:24px">
+      <a class="entry" href="#deck-unit">
+        <div class="q">«ФОТ растёт быстрее числа заказов, а штат обосновывается от прошлого года»</div>
+        <div class="a">Начните с драйверной модели численности и диагностики организационной эффективности</div>
+        <div class="go">Юнит-экономика →</div>
+      </a>
+      <a class="entry" href="#deck-scale">
+        <div class="q">«Пик закрываем переработками, а после пика теряем людей»</div>
+        <div class="a">Начните с гибкого кадрового пула и управления ранней текучестью</div>
+        <div class="go">Масштабируемость и устойчивость →</div>
+      </a>
+      <a class="entry" href="#deck-link">
+        <div class="q">«После объединения решения вязнут на стыках направлений»</div>
+        <div class="a">Начните с управленческой интеграции и матрицы полномочий</div>
+        <div class="go">Связность →</div>
+      </a>
+    </div>
+
+    <!-- ---- ЮНИТ-ЭКОНОМИКА ---- -->
+    <div class="deck" id="deck-unit">
+      <div class="deck-tag">Юнит-экономика</div>
+      <h3>Юнит-экономика: управлять затратами на персонал через численность, структуру и качество управления</h3>
+      <p class="deck-intro">HR влияет на численность, ФОТ, управленческие издержки, дублирование функций между направлениями и производительность руководителей. Эти факторы формируют значимую часть стоимости обработки заказа и обслуживания клиента.</p>
+
+      <details class="sol">
+        <summary><span class="idx">1</span><span class="ttl">Драйверная модель численности операционного контура</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Численность площадок планируется «от прошлого сезона», а не от объёма заказов</li>
+              <li>ФОТ растёт быстрее числа обработанных отправлений</li>
+              <li>Спор о штате нового объекта решается авторитетом, а не расчётом</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Модель расчёта нормативной численности по операционным драйверам: объём заказов, число позиций, доля возвратов, режим смен, трудоёмкость операций и сезонность.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Диагностируем текущий подход к планированию, определяем драйверы по типам объектов, строим расчётную модель и обучаем планировщиков на реальных расчётах ближайшего периода.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Обоснованное планирование численности и затрат на персонал на единицу заказа, меньше переработок в пик и меньше избыточного штата на спаде.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="sol">
+        <summary><span class="idx">2</span><span class="ttl">Индекс управленческой производительности руководителя объекта</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Сильных и слабых руководителей площадок различают «на глазок»</li>
+              <li>Премия руководителя слабо связана с производительностью и текучестью его объекта</li>
+              <li>Измеряется выработка, но не качество управления</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Система оценки вклада руководителя в операционные и экономические результаты площадки: производительность, стоимость операции, укомплектованность, текучесть, качество.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Определяем показатели управленческого вклада, разрабатываем индекс, проводим пилотный расчёт и калибровочные сессии, обучаем руководителей работе с показателями.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Понятно, кто из руководителей создаёт результат; площадки сопоставимы между собой; развитие становится адресным.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="sol">
+        <summary><span class="idx">3</span><span class="ttl">Диагностика организационной эффективности объединённой структуры</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>После объединения бизнесов функции дублируются между направлениями</li>
+              <li>Решение проходит четыре-пять уровней согласования</li>
+              <li>Численность управляющего центра растёт быстрее бизнеса</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Оценка того, насколько структура, уровни управления, нормы управляемости и распределение ответственности между направлениями поддерживают цели роста.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Анализируем структуру и нормы управляемости, выявляем дублирование и «серые зоны», проектируем целевую модель ролей и полномочий, готовим руководителей и сопровождаем переход.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Снижение управленческих издержек, ускорение решений, устранение дублирования и прозрачность ответственности на стыках направлений.</p>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <!-- ---- МАСШТАБИРУЕМОСТЬ ---- -->
+    <div class="deck" id="deck-scale">
+      <div class="deck-tag">Масштабируемость</div>
+      <h3>Масштабируемость: открывать новое и наращивать объём без потери качества</h3>
+      <p class="deck-intro">Скорость роста упирается не в бюджет, а в людей: как быстро набирается и выходит на норму персонал нового объекта, насколько сотрудники взаимозаменяемы и чем закрываются пики нагрузки.</p>
+
+      <details class="sol">
+        <summary><span class="idx">4</span><span class="ttl">Кадровая модель запуска нового объекта или региона</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Каждый новый объект запускается «с нуля» и по-своему</li>
+              <li>Срок выхода на плановую производительность непредсказуем</li>
+              <li>Люди для запуска снимаются с действующих площадок в ручном режиме</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Типовой кадровый пакет запуска: профили ролей, график набора, программа подготовки, состав стартовой команды и критерии кадровой готовности объекта.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Разбираем последние запуски и фиксируем, что срабатывало, собираем стандарт запуска, пилотируем на ближайшем объекте и передаём внутренней команде.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Предсказуемый срок выхода нового объекта на норму и меньше зависимости от героизма отдельных руководителей.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="sol">
+        <summary><span class="idx">5</span><span class="ttl">Конвейер быстрого ввода в строй</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Новый сотрудник выходит на норму дольше, чем в среднем держится в компании</li>
+              <li>Скорость подготовки зависит от того, кто в смене свободен</li>
+              <li>Обучение новичка съедает время производительных сотрудников</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Стандартный процесс подготовки линейного персонала под операцию: короткие модули, практические допуски, чёткие критерии самостоятельности.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Раскладываем операции на навыки и допуски, проектируем модульную программу с критериями, готовим внутренних тренеров и наставников, замеряем время выхода на норму до и после.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Сокращение времени до нормы, меньше ошибок в первые недели, снижение нагрузки на опытных сотрудников.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="sol">
+        <summary><span class="idx">6</span><span class="ttl">Модульная архитектура ролей и матрица навыков</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Сотрудник закреплён за одной зоной и не может усилить соседнюю</li>
+              <li>Перевод между участками или площадками — отдельное событие</li>
+              <li>Под новую операцию каждый раз открывается новый набор</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Разложение должностей на функции, навыки, допуски и уровни квалификации, которые можно комбинировать под разные операционные задачи и типы объектов.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Профилируем роли, строим матрицы навыков по зонам и площадкам, связываем архитектуру с обучением, допусками и внутренней мобильностью.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Рост взаимозаменяемости, гибкое перераспределение людей между зонами и объектами, меньше срочного найма.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="sol">
+        <summary><span class="idx">7</span><span class="ttl">Гибкий кадровый пул под пики нагрузки</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Пики распродаж закрываются переработками и авралом</li>
+              <li>Сроки и качество проседают именно в высокий сезон</li>
+              <li>Единственный ответ на пик — массовый срочный найм</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Заранее подготовленная группа сотрудников и руководителей, способных временно усиливать разные площадки, смены и операции.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Определяем требования и критерии отбора в пул, проводим кросс-обучение и квалификационные испытания, готовим наставников и пилотируем использование на ближайшем пике.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Устойчивость в высокий сезон, снижение зависимости от срочного найма, меньше переработок и связанного с ними оттока.</p>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <!-- ---- УСТОЙЧИВОСТЬ ---- -->
+    <div class="deck" id="deck-stability">
+      <div class="deck-tag">Устойчивость</div>
+      <h3>Устойчивость: удерживать людей и снижать кадровые риски быстрого роста</h3>
+      <p class="deck-intro">Устойчивость зависит от того, как руководители работают со сменой, сколько новичков доходит до самостоятельной работы, кто назначается на ключевые позиции и удерживаются ли люди, на которых держится операционный контур.</p>
+
+      <details class="sol">
+        <summary><span class="idx">8</span><span class="ttl">Стандарт работы руководителя операционного объекта</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Результат смены зависит от того, кто её ведёт</li>
+              <li>Обходы, разборы и обратная связь — по настроению</li>
+              <li>Новый руководитель осваивает роль методом проб и ошибок</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Единый набор ежедневных, еженедельных и ежемесячных управленческих практик начальника смены, участка или площадки.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Вместе с операционным блоком разрабатываем стандарт и сценарии типовых ситуаций, обучаем руководителей на реальных кейсах, сопровождаем в поле и оцениваем применение.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Меньше управленческой вариативности между сменами и площадками, стабильнее исполнение и выше дисциплина.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="sol">
+        <summary><span class="idx">9</span><span class="ttl">Управление ранней текучестью: первые 90 дней</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Значимая часть новичков уходит в первые недели</li>
+              <li>Стоимость найма не окупается сроком работы сотрудника</li>
+              <li>Причины ухода известны в общих словах, но не по этапам</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Разбор оттока по этапам первых месяцев — от отклика и первого дня до самостоятельной работы — и адресные меры на каждом критичном этапе.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Собираем данные и интервью по точкам выхода, строим карту оттока, проектируем меры в найме, адаптации и в работе непосредственного руководителя, пилотируем на выбранных площадках.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Снижение ранней текучести, окупаемость затрат на найм, более стабильная укомплектованность смен.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="sol">
+        <summary><span class="idx">10</span><span class="ttl">Кадровый резерв на ключевые операционные и продуктовые позиции</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Уход одного руководителя площадки виден на показателях</li>
+              <li>Ключевые позиции закрываются месяцами или только внешним наймом</li>
+              <li>Преемники существуют только в презентации</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Система выявления и подготовки преемников для критически важных операционных, продуктовых и управленческих ролей.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Определяем критические роли и критерии готовности, оцениваем кандидатов — в том числе по методике ЭРАЛидер — и калибруем их на кадровых комитетах, формируем маршруты подготовки и сопровождаем преемников до готовности.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Кадровая устойчивость роста, сокращение периода замещения и меньше зависимости от внешнего рынка.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="sol">
+        <summary><span class="idx">11</span><span class="ttl">Оценка управленческого потенциала руководителей — ЭРАЛидер</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Назначения делаются по результатам прошлой роли и лояльности</li>
+              <li>Сильный специалист становится слабым руководителем — и это выясняется поздно</li>
+              <li>В быстром росте руководителей назначают быстрее, чем успевают оценить</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Оценка руководителей и кандидатов на управленческие позиции по методике BITOBE ЭРАЛидер: управленческий потенциал, деструкторы поведения под давлением, мотивационный профиль.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Проводим оценку, готовим индивидуальные и групповые отчёты, даём развивающую обратную связь и связываем результаты с решениями о назначениях, резерве и развитии.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Меньше ошибочных назначений, объективная основа для кадровых решений и адресное развитие руководителей.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="sol">
+        <summary><span class="idx">12</span><span class="ttl">EVP и удержание операционного и технологического персонала</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>За линейный персонал конкурируете ставкой — и всё равно проигрываете соседнему работодателю</li>
+              <li>За разработчиков и продуктовые роли конкурируете со всем рынком</li>
+              <li>Люди уходят при разнице в несколько процентов дохода</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Ценностное предложение работодателя, сформулированное отдельно для операционных и для технологических ролей, и программа его реализации: за что людям стоит работать именно у вас — помимо дохода.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Исследуем причины ухода и факторы удержания по ключевым категориям, формулируем EVP, разрабатываем программу коммуникации и изменений в управленческих практиках, сопровождаем запуск.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Снижение текучести, сокращение стоимости найма и укрепление позиции работодателя на локальных рынках труда.</p>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <!-- ---- СВЯЗНОСТЬ ---- -->
+    <div class="deck" id="deck-link">
+      <div class="deck-tag">Связность</div>
+      <h3>Связность: сокращать время от возникновения проблемы до принятого и исполненного решения</h3>
+      <p class="deck-intro">Распределённая и недавно объединённая компания теряет время при размытых полномочиях, разных управленческих языках и несогласованном подключении функций.</p>
+
+      <details class="sol">
+        <summary><span class="idx">13</span><span class="ttl">Операционная самостоятельность руководителя: матрица полномочий и эскалации</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Руководитель смены согласовывает даже типовые решения</li>
+              <li>Простые проблемы поднимаются до уровня дирекции</li>
+              <li>Границы полномочий нигде не описаны</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Система определения полномочий, ресурсов и границ решений руководителя площадки при возникновении отклонений.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Анализируем типовые ситуации, проектируем матрицу решений и эскалации с нормативами реакции, обучаем руководителей на практических симуляциях и сопровождаем применение.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Сокращение времени принятия решений, снижение нагрузки на вышестоящих руководителей и рост ответственности на местах.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="sol">
+        <summary><span class="idx">14</span><span class="ttl">Настройка межфункционального взаимодействия</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Проблема «зависает» между операциями, продуктом, коммерцией и поддержкой</li>
+              <li>На стыках никто не отвечает за итоговый результат для клиента</li>
+              <li>Совещания подменяют собой решения</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Правила совместного реагирования операционных, продуктовых, коммерческих, сервисных и поддерживающих функций на отклонения и задачи роста.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>На кросс-функциональных сессиях определяем роли, нормативы подключения и ответственность за итог, закрепляем правила соглашениями и сопровождаем пилот на выбранном контуре.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Быстрее устраняются комплексные отклонения, выше согласованность направлений и меньше потерь на стыках.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="sol">
+        <summary><span class="idx">15</span><span class="ttl">Управленческая интеграция объединённых бизнесов</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>В объединённой компании сосуществуют разные управленческие культуры и разный язык</li>
+              <li>Сопоставимые роли в разных направлениях называются и оцениваются по-разному</li>
+              <li>Синергия описана в стратегии, но не закреплена в управленческих практиках</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Сведение управленческих практик объединённых бизнесов к общему ядру: единый управленческий язык, сопоставимые роли и уровни, общие правила принятия решений — при сохранении оправданных различий.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Диагностируем управленческие практики направлений, определяем общее ядро и зоны допустимых различий, проводим интеграционные сессии команд на материале реальных задач, закрепляем стандарты.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Меньше потерь на стыках объединённых бизнесов, сопоставимость ролей и решений, быстрее реализуется заявленная синергия.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="sol">
+        <summary><span class="idx">16</span><span class="ttl">Настройка управленческой команды направления</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Функции воюют вместо того, чтобы договариваться</li>
+              <li>Решения руководителя «вязнут» на уровне его заместителей</li>
+              <li>Совещания длинные, а договорённости не исполняются</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Работа с командой руководителя бизнес-направления: правила принятия и исполнения решений, распределение ответственности, разбор реальных конфликтов интересов между функциями.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Диагностируем командное взаимодействие, проводим серию командных сессий на материале реальных задач, закрепляем правила работы команды и сопровождаем их применение.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Быстрее принимаемые и исполняемые решения и согласованная работа управленческой команды.</p>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <!-- ---- КЛИЕНТСКИЙ ОПЫТ ---- -->
+    <div class="deck" id="deck-cx">
+      <div class="deck-tag">Клиентский опыт</div>
+      <h3>Клиентский опыт: обеспечивать одинаковое качество исполнения в тысячах точек контакта</h3>
+      <p class="deck-intro">В зоне HR находятся факторы качества, связанные с компетентностью сотрудников фронт-линии, качеством наставничества и устойчивостью рабочих практик там, где клиент видит компанию напрямую.</p>
+
+      <details class="sol">
+        <summary><span class="idx">17</span><span class="ttl">Наставничество и передача опыта</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Качество подготовки зависит от конкретного наставника</li>
+              <li>Новички долго выходят на самостоятельную работу</li>
+              <li>Опыт сильных сотрудников не тиражируется на другие площадки</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Система передачи опыта по единым стандартам, с понятными маршрутами, критериями готовности и ответственностью наставника.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Проводим аудит текущей практики, разрабатываем стандарт наставничества и критерии готовности, готовим наставников на практикумах и сопровождаем первые циклы.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Короче адаптация, меньше ошибок новых сотрудников, выше воспроизводимость качества между объектами.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="sol">
+        <summary><span class="idx">18</span><span class="ttl">Стандарты и обучение фронт-линии</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Оценки клиентов сильно различаются между точками при одинаковых процессах</li>
+              <li>Сотрудник знает регламент, но не знает, что делать в конфликтной ситуации</li>
+              <li>Обучение сервису сводится к инструктажу</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Стандарт поведения и программа обучения сотрудников точек выдачи, поддержки и работы с партнёрами — построенные на реальных сложных ситуациях, а не на общих принципах сервиса.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Собираем типовые ситуации и разбираем их с сильными сотрудниками, формируем стандарт и практикумы, готовим внутренних тренеров, замеряем связь с клиентскими метриками.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Меньше разброса клиентского опыта между точками и устойчивее оценки клиентов и партнёров.</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="sol">
+        <summary><span class="idx">19</span><span class="ttl">Система качества обучения</span><span class="plus">+</span></summary>
+        <div class="sol-body">
+          <div>
+            <h5>Признаки, что это про вас</h5>
+            <ul>
+              <li>Обучение оценивается по анкетам, а не по операционным и клиентским показателям</li>
+              <li>Эффект программ невозможно показать бизнесу</li>
+              <li>Бюджет на обучение распределяется «по традиции»</li>
+            </ul>
+          </div>
+          <div>
+            <h5>Что это</h5>
+            <p>Подход к оценке обучения по изменению операционных и клиентских показателей: время выхода на норму, доля ошибок, оценки клиентов, ранняя текучесть.</p>
+          </div>
+          <div>
+            <h5>Как работаем</h5>
+            <p>Определяем показатели результата, проектируем дизайн оценки, проводим пилотный замер, обучаем внутренние команды и настраиваем регулярную аналитику.</p>
+          </div>
+          <div class="effect">
+            <h5>Возможный эффект</h5>
+            <p>Более точное управление инвестициями в обучение и понятная связь программ с бизнес-результатом.</p>
+          </div>
+        </div>
+      </details>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ 04 ВНЕДРЕНИЕ ============ -->
+<section class="sec-alt" id="implementation">
+  <div class="wrap">
+    <div class="head-block">
+      <div class="eyebrow"><span class="num">04</span><span>Внедрение</span></div>
+      <h2>Состав проекта определяется задачей и необходимым уровнем поддержки</h2>
+      <hr class="rule">
+      <p class="lead">BITOBE может подключиться к отдельному этапу или сопровождать проект от диагностики до масштабирования внутри компании. Стартовый формат — компактный пилот на одной площадке, в одном регионе или контуре, с фиксированным сроком и бюджетом.</p>
+    </div>
+
+    <div class="grid-3" style="gap:18px">
+      <div class="phase">
+        <h4>Диагностика</h4>
+        <p>Анализ текущей ситуации, данных, процессов, ролей и ограничений.</p>
+        <div class="term">3–4 недели</div>
+      </div>
+      <div class="phase">
+        <h4>Разработка инструмента</h4>
+        <p>Создание модели, стандарта, дашборда, процесса, матрицы или методологии.</p>
+      </div>
+      <div class="phase">
+        <h4>Пилотирование</h4>
+        <p>Проверка решения на одном объекте, функции, смене или группе руководителей.</p>
+        <div class="term">2–4 месяца</div>
+      </div>
+      <div class="phase">
+        <h4>Обучение</h4>
+        <p>Подготовка руководителей, наставников, внутренних экспертов и пользователей инструмента.</p>
+      </div>
+      <div class="phase">
+        <h4>Сопровождение внедрения</h4>
+        <p>Поддержка участников, разбор практики, корректировка решения и контроль применения.</p>
+      </div>
+      <div class="phase">
+        <h4>Передача внутренней команде</h4>
+        <p>Подготовка материалов, методологии и внутренних специалистов для самостоятельного масштабирования.</p>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="note">
+        <h4>Роль BITOBE</h4>
+        <p>BITOBE может выступать разработчиком решения, методологическим партнёром или командой сопровождения — в зависимости от необходимого объёма поддержки.</p>
+      </div>
+      <div class="note">
+        <h4>Работаем в связке с HR</h4>
+        <p>Проектная команда — смешанная: консультанты BITOBE и HR-специалисты заказчика. Методология, материалы и подготовленные внутренние эксперты остаются в компании. HR-функция выступает соавтором решения и его владельцем после завершения проекта.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 ОБОСНОВАНИЕ ============ -->
+<section class="sec-dark" id="justification">
+  <div class="wrap">
+    <div class="head-block">
+      <div class="eyebrow"><span class="num">05</span><span>Обоснование</span></div>
+      <h2>Как обосновать проект внутри компании</h2>
+      <hr class="rule">
+      <p class="lead" style="color:#dfe4ee">Логика, с которой проект проходит защиту у генерального, операционного и финансового директоров.</p>
+    </div>
+
+    <div class="grid-4">
+      <div class="step">
+        <div class="n">1</div>
+        <h4>Привязка к показателю</h4>
+        <p>Каждый проект привязывается к показателю, который уже есть в управленческой отчётности: затраты на персонал на заказ, время выхода новичка на норму, укомплектованность смен, срок закрытия ключевых позиций, оценки клиентов. Для связи HR-метрик с бизнес-показателями используем методику дерева HR-драйверов BITOBE.</p>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <h4>Замер «до»</h4>
+        <p>Диагностика фиксирует базовый уровень показателя. Разговор о результате идёт от данных, а не от ощущений.</p>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <h4>Компактный пилот</h4>
+        <p>Решение проверяется на одной площадке, в одном регионе или контуре — с ограниченным бюджетом, фиксированным сроком и понятными критериями успеха.</p>
+      </div>
+      <div class="step">
+        <div class="n">4</div>
+        <h4>Решение по факту</h4>
+        <p>Масштабирование обсуждается после пилота — на основании измеренного изменения показателя, а не обещаний.</p>
+      </div>
+    </div>
+
+    <p class="lead serif" style="margin-top:44px;font-size:21px;color:var(--copper);max-width:74ch">
+      Такой формат переводит проект из категории «расходы на консалтинг» в категорию управляемого эксперимента с измеримым бизнес-результатом.
+    </p>
+  </div>
+</section>
+
+<!-- ============ 06 РЕЗУЛЬТАТ ============ -->
+<section id="result">
+  <div class="wrap">
+    <div class="head-block">
+      <div class="eyebrow"><span class="num">06</span><span>Результат</span></div>
+      <h2>На выходе компания получает работающий управленческий или HR-инструмент</h2>
+      <hr class="rule">
+      <p class="lead">В зависимости от выбранного направления результатом проекта может стать:</p>
+    </div>
+
+    <div class="res-row">
+      <div class="cat">Юнит-экономика</div>
+      <div class="tags">
+        <span class="tag">драйверная модель численности</span>
+        <span class="tag">индекс управленческой производительности</span>
+        <span class="tag">целевая организационная модель</span>
+      </div>
+    </div>
+    <div class="res-row">
+      <div class="cat">Масштабируемость</div>
+      <div class="tags">
+        <span class="tag">кадровый стандарт запуска объекта</span>
+        <span class="tag">программа быстрого ввода в строй</span>
+        <span class="tag">матрица навыков и модульные роли</span>
+        <span class="tag">архитектура гибкого кадрового пула</span>
+      </div>
+    </div>
+    <div class="res-row">
+      <div class="cat">Устойчивость</div>
+      <div class="tags">
+        <span class="tag">стандарт работы руководителя объекта</span>
+        <span class="tag">карта ранней текучести и меры</span>
+        <span class="tag">модель кадрового резерва</span>
+        <span class="tag">профили управленческого потенциала ЭРАЛидер</span>
+        <span class="tag">EVP и программа удержания</span>
+      </div>
+    </div>
+    <div class="res-row">
+      <div class="cat">Связность</div>
+      <div class="tags">
+        <span class="tag">матрица полномочий и эскалации</span>
+        <span class="tag">стандарт межфункционального взаимодействия</span>
+        <span class="tag">общее ядро управленческих практик</span>
+        <span class="tag">правила работы управленческой команды</span>
+      </div>
+    </div>
+    <div class="res-row">
+      <div class="cat">Клиентский опыт</div>
+      <div class="tags">
+        <span class="tag">модель наставничества</span>
+        <span class="tag">стандарт и практикумы фронт-линии</span>
+        <span class="tag">система оценки качества обучения</span>
+      </div>
+    </div>
+
+    <p class="lead" style="margin-top:38px;color:#4c5570">В каждом проекте — комплект материалов и программа подготовки внутренних команд. Обучение, рабочие сессии и сопровождение помогают встроить инструмент в операционную практику и подготовить его к масштабированию внутри компании.</p>
+  </div>
+</section>
+
+<!-- ============ 07 ПОЧЕМУ BITOBE ============ -->
+<section class="sec-alt" id="why">
+  <div class="wrap">
+    <div class="head-block">
+      <div class="eyebrow"><span class="num">07</span><span>Почему BITOBE</span></div>
+      <h2>Работаем на стыке бизнес-задачи, HR-консалтинга и обучения</h2>
+      <hr class="rule">
+      <p class="lead">BITOBE — консалтинговая компания из Санкт-Петербурга: 20 лет HR-консалтинга, организационного консалтинга, обучения и оценки персонала для крупных российских холдингов с распределённой структурой и десятками тысяч сотрудников. Зона экспертизы — организационные, кадровые и управленческие факторы, влияющие на бизнес-результат.</p>
+    </div>
+
+    <p style="font-weight:600;color:var(--navy);margin-bottom:6px">Мы соединяем:</p>
+    <div class="exp-grid">
+      <div class="exp"><span class="n">01</span>организационный дизайн</div>
+      <div class="exp"><span class="n">02</span>работу с численностью и ролями</div>
+      <div class="exp"><span class="n">03</span>оценку и развитие руководителей</div>
+      <div class="exp"><span class="n">04</span>кадровый резерв и преемственность</div>
+      <div class="exp"><span class="n">05</span>наставничество и передачу опыта</div>
+      <div class="exp"><span class="n">06</span>обучение и развитие навыков</div>
+      <div class="exp"><span class="n">07</span>управление изменениями</div>
+      <div class="exp"><span class="n">08</span>фасилитацию межфункциональной работы</div>
+      <div class="exp"><span class="n">09</span>разработку инструментов и методологий</div>
+      <div class="exp"><span class="n">10</span>оценку эффективности внедрения</div>
+    </div>
+
+    <p class="lead" style="margin-top:36px;color:#4c5570">Такой набор экспертизы позволяет проектировать комплексные решения под конкретные операционные задачи компании — от площадки до бизнес-направления.</p>
+  </div>
+</section>
+
+<!-- ============ 08 СЛЕДУЮЩИЙ ШАГ ============ -->
+<section class="sec-blue" id="next">
+  <div class="wrap">
+    <div class="head-block">
+      <div class="eyebrow"><span class="num">08</span><span>Следующий шаг</span></div>
+      <h2>Определить приоритеты, на которые HR может повлиять уже сейчас</h2>
+      <hr class="rule">
+    </div>
+
+    <div class="meet">
+      <div class="meet-card">
+        <h4>На первой встрече предлагаем определить</h4>
+        <ul>
+          <li>какие операционные приоритеты сейчас наиболее актуальны;</li>
+          <li>где находятся кадровые, организационные или управленческие ограничения;</li>
+          <li>какие решения уже существуют внутри и требуют усиления;</li>
+          <li>какой инструмент BITOBE может быть полезен;</li>
+          <li>с какого компактного пилота целесообразно начать.</li>
+        </ul>
+        <div class="fmt">Формат встречи · 30–40 минут</div>
+      </div>
+      <div class="meet-card">
+        <h4>За это время мы</h4>
+        <ul>
+          <li>сверим текущую операционную и HR-повестку;</li>
+          <li>выберем один или несколько приоритетов;</li>
+          <li>определим возможный HR-рычаг;</li>
+          <li>обсудим формат пилота и ожидаемый результат.</li>
+        </ul>
+        <div class="fmt">По итогам — понятная точка входа или ясное «не сейчас»</div>
+      </div>
+    </div>
+
+    <p class="lead" style="margin-top:34px;color:#dfe4ee">По итогам встречи станет понятно, в какой задаче участие BITOBE способно дать компании практический эффект. Отсутствие актуальной задачи также станет ясным и полезным результатом разговора.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="logo">BITOBE</span>
+    <p>HR-консалтинг, организационный консалтинг, обучение и оценка персонала. Санкт-Петербург.</p>
+    <hr class="rule foot-line" style="max-width:180px">
+    <p>
+      <a href="https://bitobe.ru">bitobe.ru</a> · <a href="https://blog.bitobe.ru">blog.bitobe.ru</a><br>
+      <a href="mailto:info@bitobe.ru">info@bitobe.ru</a> · <a href="tel:+78126775088">+7 (812) 677-50-88</a>
+    </p>
+  </div>
+</footer>
+
+<script>
+// один открытый блок решения в рамках одного приоритета
+document.querySelectorAll('.deck').forEach(function(deck){
+  var items = deck.querySelectorAll('details.sol');
+  items.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){ items.forEach(function(o){ if(o!==d) o.open = false; }); }
+    });
+  });
+});
+</script>
+</body>
+</html>
